@@ -143,3 +143,56 @@ Load only the references relevant to the current task:
 - `workflows/quality-control.md`
 - `templates/shot-list-template.md`
 - `templates/asset-register-template.md`
+
+---
+
+## Additive extension — JAC Storycraft s3.3 (2026-12)
+
+This extension is additive. It does not replace or weaken any existing XIAN-X1 principles, workflows, visual style, continuity rules, or user-confirmed project constraints. The original XIAN-X1 V1.4 style remains authoritative for the user's short-drama direction: absurd comedy, exaggerated but logically grounded situations, cinematic realism, natural performance, strict character continuity, FACIAL GEOMETRY LOCK, and SILENT AUDIO POLICY.
+
+### When to use JAC
+Route to JAC s3.3 only when the task involves story ideation, plot development, character motivation/relationships, scene construction, dialogue, action causality, genre experience, screenplay capacity, serial continuity, or script diagnosis/revision. Do not force JAC into simple image generation, character-sheet creation, visual-style transfer, or prompt-only tasks.
+
+### Storycraft principles
+- A character's choice must be supported by their circumstances, knowledge, available options, and personal stakes.
+- Consequences should alter the conditions of the next choice; do not disguise repeated resets as progression.
+- Distinguish objective facts, what each character knows, and what each character merely believes or has heard.
+- Important resources, evidence, information, and a character's ability to act must have an established source and plausible access.
+- A reversal should change the audience's understanding of established information; do not introduce an unprepared fact solely for shock.
+- Do not force every story to contain trauma, growth, reconciliation, moral compensation, or a twist. Quiet scenes, cooperation, failure, stasis, and unresolved endings may be valid.
+- Dialogue is character action: bargaining, evading, testing, concealing, refusing, provoking, reassuring, or changing a relationship. Preserve distinct character voices; do not make every character sound like the same witty writer.
+- For revisions, respect the user's authorization. Diagnosis does not authorize rewriting; local polish does not authorize new facts, characters, history, props, numbers, or changed causality.
+
+### JAC reference routing
+Use the original JAC s3.3 source package when available. Read only the references needed for the current task:
+- ideation: genuinely different story directions and selection
+- story: plot development, outline, causality, complete story
+- scene: character, relationship, scene, dialogue
+- action: physical action and spatial causality
+- prose: narrative voice and prose
+- world: social, institutional, and fictional rules
+- continuity: serial and long-form continuity
+- screen: screenplay form and runtime capacity
+- genre: audience experience and genre repair
+- revision: diagnosis, comparison, and revision
+
+### Scene and screenplay checks
+A scene may be checked through entry state, objective, obstacle, action, response, and exit-state change. This is a diagnostic tool, not a mandatory formula for every scene. When runtime is specified, account for actual dialogue delivery, physical action, reaction pauses, and audience orientation. Do not claim a script has been timed or read aloud unless that was actually done; label estimates as estimates.
+
+### Detailed shot specification — only when requested or needed
+When the user asks for detailed storyboards, exact timelines, multi-cut dramatic scenes, or directly executable video prompts, each shot must explicitly include:
+1. shot number and exact time range
+2. shot size / framing
+3. focal length or lens perspective
+4. camera position, height, angle, and direction
+5. composition: screen position, foreground/midground/background, eyeline space, subject scale
+6. camera movement, path, direction, and speed—or explicitly locked-off
+7. character action: start, progression, and end state
+8. performance: eyes, facial movement, weight shift, pause, reaction, emotional change
+9. exact dialogue and speaker; only required dialogue/action sound effects, consistent with SILENT AUDIO POLICY
+10. edit point and continuity handoff to the next shot
+
+Do not replace executable visual direction with vague labels such as “cinematic,” “dramatic close-up,” or “fast cuts.” Detailed shot specification is conditional: short creative requests remain concise.
+
+### Compatibility and source boundaries
+The JAC s3.3 source text is kept as a separate reference package; this extension is an XIAN-X1 integration layer, not a rewrite of JAC. Do not claim to have incorporated material from any archive that has not been successfully read. The user's existing style and project-specific facts take precedence over generic examples.

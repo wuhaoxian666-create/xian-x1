@@ -1,6 +1,6 @@
 # XIAN-X1 — AI Film Production Skill
 
-**Version:** 2.0.0  
+**Version:** 2.1.0  
 **Format:** Agent Skills-compatible folder (`SKILL.md` + references/workflows/templates)  
 **Primary language:** Chinese with English prompt support
 
@@ -26,11 +26,11 @@ Platform support and import conventions vary. A GitHub URL alone does not guaran
 
 ## Suggested GitHub repository
 
-Create a **public** repository named `xian-x1`, then upload the contents of this folder to its root. Keep releases tagged (for example `v2.0.0`) and use branches for substantial revisions.
+Create a **public** repository named `xian-x1`, then upload the contents of this folder to its root. Keep releases tagged (for example `v2.1.0`) and use branches for substantial revisions.
 
 ## Version notes
 
-### 2.0.0
+### 2.1.0
 - Introduces a platform-neutral Agent Skills structure.
 - Adds character-driven short-film workflow.
 - Adds continuity bible, shot list, asset register, and quality-control templates.

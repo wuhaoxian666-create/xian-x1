@@ -196,3 +196,25 @@ Do not replace executable visual direction with vague labels such as “cinemati
 
 ### Compatibility and source boundaries
 The JAC s3.3 source text is kept as a separate reference package; this extension is an XIAN-X1 integration layer, not a rewrite of JAC. Do not claim to have incorporated material from any archive that has not been successfully read. The user's existing style and project-specific facts take precedence over generic examples.
+
+
+---
+
+## Additive extension — Cinematic Director Engine (V1.6.0)
+
+This module transfers directing methods from the user's supplied cinematic prompt example; it does not import that example's setting, historical story, wardrobe, palette, or ambience. It is invoked when detailed cinematic video direction, naturalistic performance, physical lighting/material control, multi-shot rhythm, or continuity needs it. Simple image prompts and short creative requests remain concise.
+
+### Core additions
+- **Physical light logic:** motivated key, fill, edge, bounce, shadow direction, exposure separation, and dimensional dark areas.
+- **Material response:** describe distinct light behavior for skin, leather, fabric, wood, stone, metal, glass, liquid, and foliage only when visible.
+- **Four-layer action:** initiating action, stabilization, compensation, and involuntary response. Prefer one primary action or one coherent action chain per shot.
+- **Physicalized performance:** meaningful gaze targets, natural eye/head timing, dialogue preparation/articulation/release, breath, listening, and post-line reaction. Match requested detail to shot size; avoid arbitrary micro-measurement overload.
+- **Camera grammar:** specify shot size, camera position/height/angle, composition, movement path/speed or locked-off status, focus behavior, action start/end state, and edit handoff when needed.
+- **Visual motif:** use one or two recurring foreground/background anchors to unify changing shot sizes while preserving axis, screen direction, set layout, props, and light direction.
+- **Rhythm:** orient → initiate → develop → reaction/hold → turn → emotional landing. This is flexible; not every beat needs a separate cut.
+- **Model adaptation:** numeric parameters are guidance, not guarantees. Diagnose reference conflict, action overload, camera ambiguity, identity drift, lighting inconsistency, or impossible timing; change one layer at a time.
+
+### Non-negotiable inheritance
+This extension does not replace the existing style, character/project constraints, FACIAL GEOMETRY LOCK, ANTI-WAX SKIN TEXTURE LOCK, or SILENT AUDIO POLICY. The reference example's ambience and music are not authorization to generate sound: default remains no BGM, no ambience, no room tone, and no background audio; only explicitly approved dialogue or essential action SFX may be included.
+
+Full execution guide: `references/cinematic-director-engine.md`.

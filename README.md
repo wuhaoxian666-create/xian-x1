@@ -1,6 +1,6 @@
 # XIAN-X1 — AI Film Production Skill
 
-**Version:** 2.1.0  
+**Version:** 2.2.0  
 **Format:** Agent Skills-compatible folder (`SKILL.md` + references/workflows/templates)  
 **Primary language:** Chinese with English prompt support
 
@@ -39,3 +39,9 @@ Create a **public** repository named `xian-x1`, then upload the contents of this
 
 ### Migration note
 This package is a standardized V2.0 foundation. It does not claim to contain every private or historical detail from earlier V1.2 archives unless those source files are supplied and merged.
+
+
+## V1.6.0 additive update
+- Adds the Cinematic Director Engine: physical light/material response, four-layer action, physicalized performance, shot grammar, visual motifs, rhythm, model adaptation, and QC.
+- Preserves prior XIAN-X1 style, storycraft, continuity, identity/skin locks, and silent-audio defaults.
+- Full guide: `references/cinematic-director-engine.md`.

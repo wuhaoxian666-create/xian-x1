@@ -45,3 +45,12 @@ This package is a standardized V2.0 foundation. It does not claim to contain eve
 - Adds the Cinematic Director Engine: physical light/material response, four-layer action, physicalized performance, shot grammar, visual motifs, rhythm, model adaptation, and QC.
 - Preserves prior XIAN-X1 style, storycraft, continuity, identity/skin locks, and silent-audio defaults.
 - Full guide: `references/cinematic-director-engine.md`.
+
+
+## XIAN-X1 V1.7.0 additive review update
+- Adds ROUTE A: five-dimension storyboard review.
+- Adds ROUTE B: five-dimension AI video prompt risk review, audited CUT by CUT.
+- Routes storyboard input and video-prompt input separately; mixed input is reviewed as storyboard first, then prompt.
+- Adds independent reference guides and copy-ready templates under `references/` and `templates/`.
+- Adds EP02 comedy rhythm and motivated ONEWOOD lighting-depth guidance.
+- Preserves existing character/skin locks, JAC integration, Cinematic Director Engine, and silent-audio policy.
